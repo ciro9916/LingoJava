@@ -1,0 +1,7 @@
+Nome: Luigi Cognome: Verdi punteggio: 30
+Nome: Ciro Cognome: Esposito punteggio: 50
+Nome: Nico Cognome: G punteggio: 50
+Nome: ndsfaf Cognome: ssdg punteggio: 40
+Nome: Mario Cognome: Rossi punteggio: 100
+Nome: Mario Cognome: Rossi punteggio: 30
+Nome: pier Cognome: èaa punteggio: 70
