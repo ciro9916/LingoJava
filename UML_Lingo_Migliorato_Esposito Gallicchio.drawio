@@ -1,0 +1,102 @@
+<mxfile host="Electron" modified="2024-05-30T15:21:29.002Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/23.0.2 Chrome/120.0.6099.109 Electron/28.1.0 Safari/537.36" etag="o8DOw8YOEhY5K9jKXqzj" version="23.0.2" type="device">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="518" dy="523" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--0" value="Word" style="swimlane;fontStyle=2;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
+          <mxGeometry x="30" y="40" width="410" height="138" as="geometry">
+            <mxRectangle x="230" y="140" width="160" height="26" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--3" value="- FILE_NAME: static final String " style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" parent="zkfFHV4jXpPFQw0GAbJ--0" vertex="1">
+          <mxGeometry y="26" width="410" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--4" value="" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" parent="zkfFHV4jXpPFQw0GAbJ--0" vertex="1">
+          <mxGeometry y="52" width="410" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="zkfFHV4jXpPFQw0GAbJ--5" value="+ static  selezionaParoleCasuali(int n): ArrayList&lt;String&gt;&#xa;+ static FileConParoleDaIndovinare(): void &#xa;+ static Giocatori(String nome, String cognome, int punteggio): void " style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" parent="zkfFHV4jXpPFQw0GAbJ--0" vertex="1">
+          <mxGeometry y="60" width="410" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-6" value="LingoLogica" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="90" y="280" width="390" height="400" as="geometry">
+            <mxRectangle x="130" y="380" width="160" height="26" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-7" value="- rigaLavoro: int &#xa;- punteggio: int&#xa;- nome: String &#xa;- cognome: String &#xa;- parolaDaIndovinare: String &#xa;- lettereCorrette: char[] &#xa;- paroleTot: ArrayList&lt;String&gt;" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-6">
+          <mxGeometry y="26" width="390" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-8" value="" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-6">
+          <mxGeometry y="140" width="390" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-9" value="+ LingoLogica(ArrayList&lt;String&gt; parole, String nom, String cog)&#xa;+ getNome() : String&#xa;+ setNome(String nome) : void&#xa;+ getCognome() : String&#xa;+ setCognome(String cognome) : void&#xa;+ getParolaDaIndovinare() : String&#xa;+ setParolaDaIndovinare(String parolaDaIndovinare) : void&#xa;+ getLettereCorrette(int i) : char&#xa;+ setLettereCorrette(int i, char valore) : void&#xa;+ getParoleTot(int i) : String&#xa;+ RimuoviParoleTot(int i) : void&#xa;+ isVuoto() : boolean&#xa;+ VerificaRiga(JTextField[][] campiDiTesto, int k) : boolean&#xa;+ getRigaLavoro() : int&#xa;+ setRigaLavoro(int rigaLavoro) : void&#xa;+ getPunteggio() : int&#xa;+ setPunteggio(int punteggio) : void" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-6">
+          <mxGeometry y="148" width="390" height="252" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-14" value="LingoGrafica" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="30" y="830" width="390" height="340" as="geometry">
+            <mxRectangle x="130" y="380" width="160" height="26" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-15" value="- campiDiTesto:  JTextField[][]&#xa;- finestra: JFrame &#xa;- pannello: JPanel &#xa;- pulsanteFinale: JButton &#xa;+ logica: LingoLogica &#xa;- a: boolean " style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-14">
+          <mxGeometry y="26" width="390" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-16" value="" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-14">
+          <mxGeometry y="130" width="390" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-17" value="+ LingoGrafica(ArrayList&lt;String&gt; parole, String nom, String cog)&#xa;+ CreaPannello(String parola) : void&#xa;+ Finale(boolean azzeccato) : void&#xa;+ BloccaTutteRigheTranne(int k) : void&#xa;+ getCampiDiTesto(int i, int j) : JTextField&#xa;+ setCampiDiTesto(int i, int j, String contenuto) : void&#xa;+ VerificaRiga(int k) : boolean" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-14">
+          <mxGeometry y="138" width="390" height="142" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-20" value="" style="endArrow=none;html=1;rounded=0;entryX=1.008;entryY=0.902;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.003;exitY=0.902;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="YFCo4KFSsu0Dd6Gq8gLF-14" target="YFCo4KFSsu0Dd6Gq8gLF-17" source="YFCo4KFSsu0Dd6Gq8gLF-17">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint y="264" as="sourcePoint" />
+            <mxPoint x="60" y="-20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-21" value="" style="endArrow=none;html=1;rounded=0;exitX=0.025;exitY=1.038;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.006;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="YFCo4KFSsu0Dd6Gq8gLF-14" source="YFCo4KFSsu0Dd6Gq8gLF-18" target="YFCo4KFSsu0Dd6Gq8gLF-19">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="10" y="30" as="sourcePoint" />
+            <mxPoint x="60" y="-20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-18" value="                AscoltatoreBottoni" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-14">
+          <mxGeometry y="280" width="390" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-19" value="+  actionPerformed(ActionEvent e): void" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-14">
+          <mxGeometry y="304" width="390" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-22" value="Giocatore" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;rounded=0;shadow=0;strokeWidth=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="510" y="40" width="260" height="342" as="geometry">
+            <mxRectangle x="130" y="380" width="160" height="26" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-23" value="- frame: JFrame &#xa;- nameField: JTextField &#xa;- surnameField: JTextField &#xa;- button: JButton &#xa;- nameLabel: JLabel &#xa;- surnameLabel: JLabel " style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rounded=0;shadow=0;html=0;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-22">
+          <mxGeometry y="26" width="260" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-24" value="" style="line;html=1;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-22">
+          <mxGeometry y="120" width="260" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-25" value="+ Giocatore()&#xa;+ getFrame(): JFrame&#xa;+ getNameField(): JTextField&#xa;+ getSurnameField(): JTextField&#xa;+ getButton(): JButton&#xa;+ getNameLabel(): JLabel&#xa;+ getSurnameLabel(): JLabel&#xa;- Start(): void" style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-22">
+          <mxGeometry y="128" width="260" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-26" value="            AscoltatoreBottoni  " style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-22">
+          <mxGeometry y="260" width="260" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-27" value="&#xa;+ actionPerformed(ActionEvent e): void " style="text;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" vertex="1" parent="YFCo4KFSsu0Dd6Gq8gLF-22">
+          <mxGeometry y="284" width="260" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-28" value="" style="endArrow=none;html=1;rounded=0;exitX=0.012;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=-0.042;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="YFCo4KFSsu0Dd6Gq8gLF-22" target="YFCo4KFSsu0Dd6Gq8gLF-26" source="YFCo4KFSsu0Dd6Gq8gLF-25">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-1" y="90" as="sourcePoint" />
+            <mxPoint x="260" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YFCo4KFSsu0Dd6Gq8gLF-29" value="" style="endArrow=none;html=1;rounded=0;exitX=0.025;exitY=1.038;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.006;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="YFCo4KFSsu0Dd6Gq8gLF-22" source="YFCo4KFSsu0Dd6Gq8gLF-26" target="YFCo4KFSsu0Dd6Gq8gLF-27">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="10" y="30" as="sourcePoint" />
+            <mxPoint x="60" y="-20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
